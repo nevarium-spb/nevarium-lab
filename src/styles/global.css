@@ -421,13 +421,13 @@ p {
 
 /* ---------- Стекло ---------- */
 
+/* Карточка непрозрачная: стеклянный оттенок лежит поверх цвета фона, поэтому
+   созвездия и линии живого фона остаются позади карточки и не просвечивают. */
 .glass {
   position: relative;
-  background: var(--glass);
+  background: linear-gradient(var(--glass), var(--glass)), var(--bg);
   border: 1px solid var(--stroke);
   border-radius: var(--radius-lg);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
   box-shadow: var(--shadow-glass);
 }
 
@@ -447,7 +447,7 @@ p {
 .glass--hover:hover {
   transform: translateY(-5px);
   border-color: var(--stroke-bright);
-  background: var(--glass-strong);
+  background: linear-gradient(var(--glass-strong), var(--glass-strong)), var(--bg);
 }
 
 /* ---------- Кнопки ---------- */

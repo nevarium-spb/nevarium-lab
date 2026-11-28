@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "open sans",
+        "createdAt": "2026-11-28T03:44:03.892Z",
+        "reason": "Не менял в этой сессии; шрифт задан дизайн-системой проекта и обоснован в комментарии global.css (self-hosted ради политики ПДн, кириллица). Владелица замену не просила"
+      }
+    ]
+  }
+}

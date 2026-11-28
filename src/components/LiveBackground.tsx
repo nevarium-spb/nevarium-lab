@@ -43,7 +43,8 @@ export default function LiveBackground() {
       canvas.width = w * dpr
       canvas.height = h * dpr
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-      const count = Math.min(105, Math.max(40, Math.floor((w * h) / 15000)))
+      // Плотность +30% к прежней (было 105 / 40 / 15000 px² на точку)
+      const count = Math.min(137, Math.max(52, Math.floor((w * h) / 11500)))
       ps = Array.from({ length: count }, () => ({
         x: Math.random() * w,
         y: Math.random() * h,
